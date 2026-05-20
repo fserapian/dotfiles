@@ -16,6 +16,7 @@ alias pcat="pygmentize -f terminal256 -O style=native -g"
 alias sail='[ -f sail ] && sh sail || sh vendor/bin/sail'
 alias mc='magento-cloud'
 alias vi=nvim
+alias brewup='brew update && brew upgrade && brew cleanup'
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm

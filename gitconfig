@@ -1,9 +1,10 @@
 [user]
     name = Fadi Serapian
-    email = fadi.serapian@gmail.com
+    email = fadis@mooseknuckles.com
 
 [core]
     editor = vim
+    pager = delta
 
 [color]
     ui = true
@@ -58,3 +59,11 @@
 
     # quick save
     save = !git add -A && git commit -m "wip"
+[interactive]
+    diffFilter = delta --color-only
+[delta]
+    navigate = true
+    side-by-side = true
+    line-numbers = true
+    decorations = true
+    syntax-theme = Dracula
