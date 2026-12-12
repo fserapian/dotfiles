@@ -15,7 +15,7 @@ alias pf="clear && vendor/bin/phpunit --filter"
 alias pcat="pygmentize -f terminal256 -O style=native -g"
 alias sail='[ -f sail ] && sh sail || sh vendor/bin/sail'
 alias mc='magento-cloud'
-alias vi=nvim
+alias vim=nvim
 alias brewup='brew update && brew upgrade && brew cleanup'
 
 export NVM_DIR="$HOME/.nvm"
