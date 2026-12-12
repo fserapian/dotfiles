@@ -25,6 +25,7 @@ return {
             css = { "prettier" },
             scss = { "prettier" },
             html = { "prettier" },
+            liquid = { "prettier" },
             json = { "prettier" },
             jsonc = { "prettier" },
             yaml = { "prettier" },

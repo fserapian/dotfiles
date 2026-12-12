@@ -12,6 +12,7 @@ return {
             { "<leader>s", group = "Splits" },
             { "<leader>c", group = "Code" },
             { "<leader>r", group = "Refactor" },
+            { "<leader>t", group = "Terminal" },
         },
     },
 }
